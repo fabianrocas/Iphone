@@ -57,10 +57,59 @@ Aciertos que conviene replicar:
 
 ### Qué no se vio
 
-- **ForeverSongs:** carrito, precio final y extras en pantalla. Me detuve en el correo: sus términos prohíben datos falsos y uso automatizado.
+- **ForeverSongs:** el pago y lo que sigue. El carrito sí se vio (ver "Lanzamiento en Colombia").
 - **Musimee:** la canción de Benjamín sonando y el pago real. El botón final pasa por una verificación anti-robots que no se intentó eludir. Las pantallas posteriores se describen por los textos que el quiz carga y por su FAQ.
 
 Para completar esto, basta con que una persona termine el quiz de Musimee en su teléfono y guarde capturas.
+
+## Lanzamiento en Colombia
+
+### Biblioteca de anuncios de Meta (26-12-2026, anuncios activos en Colombia)
+
+"Canción personalizada" da unos 1.300 resultados, incluidos algunos que no son canciones. Se leyó la primera página, unos 27 anuncios.
+
+| Anunciante | Oferta | Precio anunciado | Cierra por |
+|---|---|---|---|
+| Musimee | "Crea la tuya en menos de 5 minutos" | No lo muestra (63.000 en su sitio) | Web |
+| MelodÍA Express | IA, lista en minutos; activo desde el 15-01-2026 | $9.000 (antes $15.000) | WhatsApp |
+| Cancion Express | Aprueba la letra antes de pagar, 10–15 min | $30.000 | WhatsApp |
+| Emotia Studio | Cumpleaños, 15 años | $30.000 | WhatsApp |
+| Gaia EduMarket | "Escúchala antes de pagar" | No lo muestra | WhatsApp |
+| Cantamos tu historia | "Paga cuando escuches tu canción" | No lo muestra | WhatsApp |
+| Notas Infinitas | "Artistas", menos de 24 h, 50–60 % de descuento | No lo muestra | Web |
+| Canción Eterna | "Hoy hice llorar a mi esposa", 50 % | No lo muestra | Web |
+
+**Musimee** tiene unos 9 anuncios activos en Colombia. Uno corre desde el 14 de octubre y los otros 8 empezaron el 15 y 16 de diciembre. Usan solo 2 textos, con la misma promesa: la reacción de unos padres a la canción con el nombre de su hija. Que repitan ese ángulo sugiere que les funciona, pero la biblioteca no muestra ventas ni gasto.
+
+**ForeverSongs** no apareció, pero la biblioteca dio falsos vacíos con otras búsquedas, así que no prueba que no anuncie. No se pudieron ver los videos.
+
+### Carrito de ForeverSongs desde Colombia
+
+- Canción US$39 (tachado US$99), cobrada en dólares.
+- Paquete US$24 (tachado US$37): letra para enmarcar con QR, portada con foto y versión en otro estilo.
+- Entrega en 1 hora US$15. Cambios ilimitados "gratis si lo eliges hoy".
+- Géneros para Colombia: vallenato, música popular, champeta, cumbia colombiana, salsa, entre otros.
+
+### Qué cambia en el plan
+
+1. **Escuchar antes de pagar ya no diferencia:** varios locales lo ofrecen. La ventaja debe ser quiz web cómodo, entrega inmediata, marca confiable y pago local.
+2. **Precio inicial sugerido: $39.900**, a probar contra $49.900. Queda entre los $30.000 de WhatsApp y los $63.000 de Musimee. Extras: segunda canción, video con fotos y letra para enmarcar.
+3. **Letra gratis primero, audio después.** A $39.900 no alcanza para regalar audio a todos: con los supuestos de "Números a vigilar", la música costaría unos US$12 por venta, casi todo el ingreso. Se muestra la letra completa y el audio de 50 s se genera al confirmar el WhatsApp.
+4. **WhatsApp es canal principal:** para entregar, recuperar ventas y atender.
+5. **Pagos:** Nequi, PSE y tarjeta. Musimee declara que no acepta Nequi, Daviplata ni PSE. Comparar Wompi y Mercado Pago.
+6. **Géneros de salida:** vallenato, música popular, balada, salsa, cumbia y reguetón. La prueba de calidad de la fase 1 se hace con estos.
+7. **Ley:** el derecho de retracto (art. 47, Ley 1480) tiene excepción para productos hechos a la medida; un abogado debe confirmar si cubre una canción digital.
+
+### Nombres propuestos
+
+| Nombre | Idea |
+|---|---|
+| **Dedicanto** (recomendado) | Dedicar + canto: dice qué es y se recuerda fácil |
+| Cantuya | "Canta tuya": cercano, corto |
+| Serenalia | Serenata, tradición muy colombiana |
+| Tonalma | Tono + alma: más emotivo |
+
+En una búsqueda web rápida no aparecieron marcas musicales con estos nombres. Falta revisar dominio, redes y registro en la SIC antes de decidir.
 
 ## Qué se replica y qué no
 
@@ -136,13 +185,14 @@ Medir desde el primer día: término del quiz, vista previa escuchada, compra, r
 
 ## Decisiones pendientes
 
-1. País y moneda de lanzamiento. Se supuso Chile solo para la simulación.
-2. Nombre y dominio de la marca.
+1. Nombre de la marca. (País: Colombia, decidido.)
+2. Precio inicial.
 3. Empresa que cobra, porque define la pasarela de pago.
 4. Presupuesto de prueba para música y publicidad.
 
 ## Fuentes
 
+- Biblioteca de anuncios de Meta, Colombia, búsqueda "canción personalizada" y página de Musimee
 - https://foreversongs.com/es-CL y sus páginas de precios, términos y "¿es confiable?"
 - https://musimee.com/es/ y sus páginas de FAQ, términos, derechos de autor y entrega; https://musimee.com/quiz/es/
 - https://elevenlabs.io/music-terms
